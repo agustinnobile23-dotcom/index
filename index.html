@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creación Web | Agustín Nobile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+            color: #e2e8f0;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            margin: 40px 0;
+            max-width: 800px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(to right, #d4af37, #f1f5f9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .subtitle { color: #94a3b8; font-size: 1.2rem; }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            width: 100%;
+            max-width: 1100px;
+            padding: 20px;
+        }
+
+        .logo-card {
+            background: rgba(30, 41, 59, 0.7);
+            border-radius: 24px;
+            padding: 40px 25px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .logo-card:hover {
+            transform: translateY(-10px);
+            border-color: #d4af37;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .icon-box {
+            font-size: 3.5rem;
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+
+        .logo-name { font-size: 1.8rem; margin-bottom: 15px; color: #fff; }
+
+        .logo-desc { color: #cbd5e1; margin-bottom: 25px; line-height: 1.6; }
+
+        .btn-whatsapp {
+            background: #d4af37;
+            color: #0f172a;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+            font-size: 1rem;
+        }
+
+        .btn-whatsapp:hover {
+            background: #fff;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 40px;
+            text-align: center;
+            color: #64748b;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            width: 100%;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 2.2rem; }
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CREACIÓN WEB</h1>
+        <p class="subtitle">Agustín Nobile | Hernando, Córdoba</p>
+    </header>
+    
+    <div class="container">
+        <div class="logo-card">
+            <div>
+                <div class="icon-box"><i class="fas fa-list-ul"></i></div>
+                <h2 class="logo-name">Catálogos Digitales</h2>
+                <p class="logo-desc">Perfecto para comercios. Tus productos organizados para que tus clientes te compren por WhatsApp sin vueltas.</p>
+            </div>
+            <a href="https://wa.me/5493534014734?text=Hola%20Agustin,%20quiero%20consultar%20por%20un%20Catalogo%20Digital" class="btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> CONTRATAR PLAN
+            </a>
+        </div>
+        
+        <div class="logo-card" style="border-color: #d4af37; background: rgba(212, 175, 55, 0.05);">
+            <div>
+                <div class="icon-box"><i class="fas fa-store"></i></div>
+                <h2 class="logo-name">Web de Negocio</h2>
+                <p class="logo-desc">Tu empresa abierta 24/7. Mostrá tus servicios y profesionalismo a todo el país desde Hernando.</p>
+            </div>
+            <a href="https://wa.me/5493534014734?text=Hola%20Agustin,%20quiero%20consultar%20por%20una%20Web%20de%20Negocio" class="btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> CONTRATAR PLAN
+            </a>
+        </div>
+        
+        <div class="logo-card">
+            <div>
+                <div class="icon-box"><i class="fas fa-rocket"></i></div>
+                <h2 class="logo-name">Landing Page</h2>
+                <p class="logo-desc">Páginas de alto impacto diseñadas para vender un servicio específico de forma rápida y efectiva.</p>
+            </div>
+            <a href="https://wa.me/5493534014734?text=Hola%20Agustin,%20quiero%20consultar%20por%20una%20Landing%20Page" class="btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> CONTRATAR PLAN
+            </a>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Creación Web - Agustín Nobile</p>
+        <p>Hernando, Córdoba, Argentina</p>
+    </footer>
+
+</body>
+</html>
